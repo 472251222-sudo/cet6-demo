@@ -1,0 +1,33 @@
+// Photography from Pexels, https://www.pexels.com/license/
+const cardPhotoFiles = {
+  "mountain-lake": "content/card-photo-mountain-lake.jpg", // https://www.pexels.com/photo/20219915/
+  "misty-cliff": "content/card-photo-misty-cliff.jpg", // https://www.pexels.com/photo/38755591/
+  "forest-mist": "content/card-photo-forest-mist.jpg", // https://www.pexels.com/photo/29562692/
+  "library": "content/card-photo-library.jpg", // https://www.pexels.com/photo/36361384/
+  "rain-window": "content/card-photo-rain-window.jpg", // https://www.pexels.com/photo/9501140/
+  "cafe": "content/card-photo-cafe.jpg", // https://www.pexels.com/photo/39894915/
+  "tatami": "content/card-photo-tatami.jpg", // https://www.pexels.com/photo/34985823/
+  "wet-street": "content/card-photo-wet-street.jpg", // https://www.pexels.com/photo/36329607/
+  "tramway": "content/card-photo-tramway.jpg", // https://www.pexels.com/photo/35993161/
+  "elevated-train": "content/card-photo-elevated-train.jpg", // https://www.pexels.com/photo/28281009/
+  "concrete-stairs": "content/card-photo-concrete-stairs.jpg", // https://www.pexels.com/photo/18585105/
+  "gallery-corridor": "content/card-photo-gallery-corridor.jpg", // https://www.pexels.com/photo/28542065/
+  "stone-arches": "content/card-photo-stone-arches.jpg", // https://www.pexels.com/photo/29403393/
+  "glass-facade": "content/card-photo-glass-facade.jpg", // https://www.pexels.com/photo/29464842/
+  "open-book": "content/card-photo-open-book.jpg", // https://www.pexels.com/photo/28426413/
+  "tea-steam": "content/card-photo-tea-steam.jpg", // https://www.pexels.com/photo/4563760/
+  "book-stack": "content/card-photo-book-stack.jpg", // https://www.pexels.com/photo/38173017/
+  "green-stone": "content/card-photo-green-stone.jpg", // https://www.pexels.com/photo/28288788/
+  "dyed-paper": "content/card-photo-dyed-paper.jpg", // https://www.pexels.com/photo/8823345/
+  "oxidized-copper": "content/card-photo-oxidized-copper.jpg", // https://www.pexels.com/photo/19455170/
+  "blue-textile": "content/card-photo-blue-textile.jpg", // https://www.pexels.com/photo/7640901/
+  "star-field": "content/card-photo-star-field.jpg", // https://www.pexels.com/photo/14105167/
+  "radio-dish": "content/card-photo-radio-dish.jpg", // https://www.pexels.com/photo/6325001/
+  "ice-macro": "content/card-photo-ice-macro.jpg", // https://www.pexels.com/photo/36111451/
+  "light-trails": "content/card-photo-light-trails.jpg", // https://www.pexels.com/photo/13800328/
+  "pigment-water": "content/card-photo-pigment-water.jpg", // https://www.pexels.com/photo/9669096/
+  "sand-dunes": "content/card-photo-sand-dunes.jpg", // https://www.pexels.com/photo/35483689/
+  "plant-shadow": "content/card-photo-plant-shadow.jpg", // https://www.pexels.com/photo/8516694/
+  "water-ripples": "content/card-photo-water-ripples.jpg", // https://www.pexels.com/photo/16068775/
+  "silk-folds": "content/card-photo-silk-folds.jpg", // https://www.pexels.com/photo/34833659/
+};
